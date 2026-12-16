@@ -1,0 +1,43 @@
+// =============================================================================
+// gems.rc — Windows resource script compiled by windres.exe
+// =============================================================================
+// Embeds directly into Gems.exe:
+//   1. The multi-resolution robot head icon (gems.ico: 16..256 px).
+//   2. Standard Windows file metadata (Properties -> Details of Gems.exe).
+// =============================================================================
+
+#include <winver.h>
+#include "resource.h"
+
+// Main application icon (first ICON resource becomes the EXE icon in Explorer)
+IDI_APPICON ICON "gems.ico"
+
+// Version metadata displayed in Windows Explorer and Task Manager
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,1,0,0
+ PRODUCTVERSION 2,1,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        // Language code 040c04b0 = French (France), Unicode
+        BLOCK "040c04b0"
+        BEGIN
+            VALUE "CompanyName", "Gems"
+            VALUE "FileDescription", "Gems — Moniteur de crédits Antigravity"
+            VALUE "FileVersion", "2.1.0.0"
+            VALUE "InternalName", "Gems"
+            VALUE "OriginalFilename", "Gems.exe"
+            VALUE "ProductName", "Gems"
+            VALUE "ProductVersion", "2.1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x040c, 1200
+    END
+END
